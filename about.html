@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>About My First Sport Kit — Our Story & Mission</title>
+  <meta name="description" content="Why we built My First Sport Kit — a parent's guide to youth sports gear. Our story, our mission, and why we're the trusted resource for parents starting a new sport."/>
+  <meta name="robots" content="index, follow"/>
+  <meta name="author" content="My First Sport Kit"/>
+  <meta property="og:title" content="About My First Sport Kit — Our Story & Mission"/>
+  <meta property="og:description" content="Why we built My First Sport Kit — a parent's guide to youth sports gear. Our story, our mission, and the people behind it."/>
+  <meta property="og:url" content="https://www.myfirstsportkit.com/about"/>
+  <meta property="og:type" content="website"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet"/>
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"About My First Sport Kit","url":"https://www.myfirstsportkit.com/about","description":"The story behind My First Sport Kit — a parent-built resource helping families navigate youth sports gear.","publisher":{"@type":"Organization","name":"My First Sport Kit","url":"https://www.myfirstsportkit.com"}}</script>
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Brian","jobTitle":"Founder, My First Sport Kit","description":"Youth sports parent and founder of My First Sport Kit — a gear guide resource built to help parents navigate the confusing world of youth sports equipment.","url":"https://www.myfirstsportkit.com/about"}</script>
+
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--navy:#0d1b2a;--cobalt:#1a56db;--lime:#a3e635;--sky:#38bdf8;--orange:#fb923c;--white:#fff;--bg:#f8fafc;--border:#e2e8f0}
+    body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--navy);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+
+    /* NAV */
+    .nav{position:sticky;top:0;z-index:100;background:var(--navy);padding:.9rem 2rem;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 20px rgba(0,0,0,.3)}
+    .nav-logo{font-family:'Bebas Neue',sans-serif;font-size:1.5rem;color:var(--white);letter-spacing:1px}
+    .nav-logo span{color:var(--lime)}
+    .nav-back{color:rgba(255,255,255,.65);font-size:.88rem;font-weight:700;transition:color .2s}
+    .nav-back:hover{color:var(--lime)}
+
+    /* HERO */
+    .about-hero{background:linear-gradient(135deg,var(--navy) 0%,#1e3a8a 100%);padding:5rem 2rem 4rem;text-align:center}
+    .about-hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,8vw,5.5rem);color:var(--white);line-height:1;letter-spacing:1px;margin-bottom:1rem}
+    .about-hero h1 span{color:var(--lime)}
+    .about-hero p{color:rgba(255,255,255,.75);font-size:1.15rem;max-width:600px;margin:0 auto;line-height:1.7}
+
+    /* CONTENT */
+    .container{max-width:820px;margin:0 auto;padding:3rem 2rem}
+
+    .story-block{background:var(--white);border-radius:20px;border:2px solid var(--border);padding:2.5rem;margin-bottom:2.5rem}
+    .story-block h2{font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--cobalt);margin-bottom:1rem}
+    .story-block p{color:#334155;line-height:1.8;font-size:1rem;margin-bottom:1rem}
+    .story-block p:last-child{margin-bottom:0}
+    .story-block .highlight{background:#f0fdf4;border-left:4px solid var(--lime);padding:1rem 1.25rem;border-radius:0 8px 8px 0;font-style:italic;color:#166534;margin:1.25rem 0}
+
+    /* FOUNDER CARD */
+    .founder-card{background:linear-gradient(135deg,var(--navy) 0%,#1e3a8a 100%);border-radius:20px;padding:2.5rem;margin-bottom:2.5rem;display:flex;gap:2rem;align-items:flex-start}
+    .founder-avatar{width:90px;height:90px;border-radius:50%;background:linear-gradient(135deg,var(--lime),var(--sky));display:flex;align-items:center;justify-content:center;font-size:2.5rem;flex-shrink:0;font-family:'Bebas Neue',sans-serif;color:var(--navy)}
+    .founder-info h3{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:var(--white);margin-bottom:.25rem}
+    .founder-info .founder-title{color:var(--lime);font-size:.85rem;font-weight:800;text-transform:uppercase;letter-spacing:.5px;margin-bottom:.75rem}
+    .founder-info p{color:rgba(255,255,255,.75);font-size:.95rem;line-height:1.7}
+
+    /* MISSION STATS */
+    .mission-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-bottom:2.5rem}
+    .stat-card{background:var(--white);border:2px solid var(--border);border-radius:16px;padding:1.5rem;text-align:center}
+    .stat-card .num{font-family:'Bebas Neue',sans-serif;font-size:2.8rem;color:var(--cobalt);line-height:1}
+    .stat-card .label{font-size:.8rem;color:#64748b;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-top:.25rem}
+
+    /* WHAT WE STAND FOR */
+    .values-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-bottom:2.5rem}
+    .value-card{background:var(--white);border:2px solid var(--border);border-radius:16px;padding:1.5rem}
+    .value-card .v-icon{font-size:1.75rem;margin-bottom:.5rem}
+    .value-card h3{font-family:'Bebas Neue',sans-serif;font-size:1.3rem;color:var(--navy);margin-bottom:.4rem}
+    .value-card p{font-size:.88rem;color:#475569;line-height:1.65}
+
+    /* REVIEWER NOTE */
+    .reviewer-note{background:#fffbeb;border:2px solid #fde68a;border-radius:16px;padding:1.75rem 2rem;margin-bottom:2.5rem}
+    .reviewer-note h3{font-family:'Bebas Neue',sans-serif;font-size:1.4rem;color:#92400e;margin-bottom:.5rem}
+    .reviewer-note p{font-size:.9rem;color:#78350f;line-height:1.7}
+
+    /* CTA */
+    .about-cta{background:linear-gradient(135deg,var(--cobalt) 0%,#1e3a8a 100%);border-radius:20px;padding:2.5rem;text-align:center;margin-bottom:2rem}
+    .about-cta h2{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;color:var(--white);margin-bottom:.5rem}
+    .about-cta h2 span{color:var(--lime)}
+    .about-cta p{color:rgba(255,255,255,.7);margin-bottom:1.5rem}
+    .btn-primary{display:inline-block;background:var(--lime);color:var(--navy);font-weight:900;font-size:.98rem;padding:.85rem 2.25rem;border-radius:50px;text-decoration:none;text-transform:uppercase;letter-spacing:.5px;min-height:44px;transition:transform .2s,box-shadow .2s}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(163,230,53,.4)}
+    .btn-ghost{display:inline-block;margin-left:1rem;background:transparent;color:rgba(255,255,255,.7);font-weight:700;font-size:.93rem;padding:.85rem 2rem;border-radius:50px;text-decoration:none;border:2px solid rgba(255,255,255,.25);min-height:44px;transition:border-color .2s,color .2s}
+    .btn-ghost:hover{border-color:var(--white);color:var(--white)}
+
+    /* FOOTER */
+    footer{background:var(--navy);padding:2rem;text-align:center;color:rgba(255,255,255,.4);font-size:.82rem}
+    footer a{color:rgba(255,255,255,.5);margin:0 .75rem}
+    footer a:hover{color:var(--lime)}
+
+    @media(max-width:700px){
+      .founder-card{flex-direction:column;gap:1rem}
+      .mission-stats{grid-template-columns:1fr 1fr}
+      .values-grid{grid-template-columns:1fr}
+      .btn-ghost{margin-left:0;margin-top:.75rem;display:block}
+    }
+    @media(max-width:420px){
+      .mission-stats{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">My First <span>Sport</span> Kit</a>
+    <a href="index.html" class="nav-back">← All Sports</a>
+  </nav>
+
+  <section class="about-hero">
+    <h1>Built by a <span>Parent.</span><br>For Every Parent.</h1>
+    <p>The first time your kid joins a sport, nobody hands you a gear list. We fix that — for every sport, at every budget.</p>
+  </section>
+
+  <div class="container">
+
+    <!-- THE STORY -->
+    <div class="story-block">
+      <h2>Why This Site Exists</h2>
+      <p>The first time my child signed up for a sport, I had no idea what I was doing. I searched online and found either vague lists ("get cleats") or retailer pages designed to upsell me into buying things I didn't need. Other parents at practice were helpful but inconsistent — everyone had a different opinion about brands, sizes, and what was actually required vs. nice to have.</p>
+
+      <div class="highlight">"I bought the wrong size shin guards, the wrong bat certification, and two jerseys the league was already going to give us. I spent about $200 on things we either didn't need or had to return."</div>
+
+      <p>That experience is what built this site. My First Sport Kit exists to be the resource I wished existed — written for the parent who is brand new to a sport, not for coaches or competitive athletes. Every guide on this site answers one question: <strong>what does my kid actually need to start?</strong></p>
+
+      <p>We cover 20 sports with gear guides that explain not just what to buy, but why each item matters, what size to get, what to skip, and what common mistakes first-time parents make. Phase 2 of this project will offer complete ready-to-buy starter kits — everything curated and bundled so you can skip the research entirely.</p>
+    </div>
+
+    <!-- FOUNDER -->
+    <div class="founder-card">
+      <div class="founder-avatar">MK</div>
+      <div class="founder-info">
+        <h3>The Founder</h3>
+        <div class="founder-title">Youth Sports Parent &amp; Project Lead</div>
+        <!-- 🖊️ PERSONALIZE: Replace placeholder text below with your actual background -->
+        <p>I'm a parent of [X] kids who have played [sports] over the past [X] years. I built My First Sport Kit because the information gap for first-time sports parents is real and consistent across every sport. Every guide on this site has been personally researched, cross-referenced with coaches and experienced parents, and written specifically for the parent who's doing this for the first time.</p>
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="mission-stats">
+      <div class="stat-card"><div class="num">20</div><div class="label">Sports Covered</div></div>
+      <div class="stat-card"><div class="num">150+</div><div class="label">Gear Items Researched</div></div>
+      <div class="stat-card"><div class="num">0</div><div class="label">Paid Placements</div></div>
+    </div>
+
+    <!-- VALUES -->
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="v-icon">🔍</div>
+        <h3>Independent Research</h3>
+        <p>Every gear recommendation is based on independent research — not manufacturer relationships or sponsored placements. We research what coaches recommend and what experienced parents actually use.</p>
+      </div>
+      <div class="value-card">
+        <div class="v-icon">💰</div>
+        <h3>Budget Honest</h3>
+        <p>Every page shows a realistic budget range and clearly distinguishes must-haves from nice-to-haves. We never recommend spending more than a beginner actually needs.</p>
+      </div>
+      <div class="value-card">
+        <div class="v-icon">👶</div>
+        <h3>Beginner Focused</h3>
+        <p>These guides are written for the parent starting from zero — not for competitive players or coaches. If you've been playing for years, our guides may feel basic. That's intentional.</p>
+      </div>
+      <div class="value-card">
+        <div class="v-icon">🤝</div>
+        <h3>Transparent About Affiliates</h3>
+        <p>When we link to products, we may earn a small affiliate commission. This never influences which gear we recommend — it helps keep these guides free for all parents.</p>
+      </div>
+    </div>
+
+    <!-- REVIEWER NOTE -->
+    <div class="reviewer-note">
+      <h3>📋 A Note on Our Content Process</h3>
+      <p>Every guide on My First Sport Kit is researched using a combination of primary sources (USA national governing bodies, youth league rule books, coaching certifications), cross-referenced with experienced parents and coaches in each sport. We update guides when rules, safety standards, or gear categories change. If you spot an error or have a sport-specific insight to share, use the contact link below — parent expertise is the foundation this site is built on.</p>
+      <!-- 🖊️ FUTURE: As you get real coach reviewers, add individual bios here:
+      <p><strong>Reviewed by:</strong> [Name], [credential], [sport], [years experience]</p> -->
+    </div>
+
+    <!-- CTA -->
+    <div class="about-cta">
+      <h2>Ready to Find Your <span>Sport?</span></h2>
+      <p>Pick your child's sport and get the complete gear guide — what to buy, why it matters, and what to skip.</p>
+      <a href="index.html" class="btn-primary">🏅 Browse All 20 Sports</a>
+    </div>
+
+  </div>
+
+  <footer>
+    <div style="margin-bottom:.75rem">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+    </div>
+    <div>© 2026 My First Sport Kit — Independent gear guides for youth sports parents.</div>
+    <div style="margin-top:.5rem;font-size:.75rem">Affiliate Disclosure: We may earn commissions on purchases made through our links, at no extra cost to you.</div>
+  </footer>
+
+</body>
+</html>

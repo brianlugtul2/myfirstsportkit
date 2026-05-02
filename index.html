@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>My First Sport Kit - Complete Gear Guides for Kids Starting a New Sport</title>
+  <meta name="description" content="The complete gear guide for parents whose kids are starting a new sport. Find exactly what your child needs for soccer, basketball, volleyball, flag football, and 15+ more sports."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{--navy:#0d1b2a;--cobalt:#1a56db;--sky:#38bdf8;--lime:#a3e635;--orange:#fb923c;--white:#fff;--offwhite:#f8fafc;--muted:#64748b;--border:#e2e8f0}
+    html{scroll-behavior:smooth}
+    body{font-family:'Nunito',sans-serif;background:var(--offwhite);color:var(--navy);overflow-x:hidden}
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--navy);display:flex;align-items:center;justify-content:space-between;padding:0 2rem;height:64px;box-shadow:0 2px 20px rgba(0,0,0,.3)}
+    .nav-logo{font-family:'Bebas Neue',sans-serif;font-size:1.6rem;color:var(--white);text-decoration:none;letter-spacing:1px}
+    .nav-logo span{color:var(--lime)}
+    .nav-links{display:flex;gap:1.5rem;align-items:center}
+    .nav-link{font-size:.85rem;font-weight:700;color:rgba(255,255,255,.6);text-decoration:none;transition:color .2s}
+    .nav-link:hover{color:var(--white)}
+    .nav-cta{background:var(--lime);color:var(--navy)!important;padding:.4rem 1.1rem;border-radius:50px;font-weight:900}
+    .hero{background:var(--navy);padding:7rem 2rem 5rem;position:relative;overflow:hidden;text-align:center}
+    .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 30%,rgba(26,86,219,.35) 0%,transparent 70%),radial-gradient(ellipse 40% 40% at 10% 90%,rgba(56,189,248,.15) 0%,transparent 60%)}
+    .hero-badge{display:inline-flex;align-items:center;gap:.4rem;background:rgba(163,230,53,.15);border:1px solid rgba(163,230,53,.4);color:var(--lime);font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;padding:.35rem 1rem;border-radius:50px;margin-bottom:1.5rem;position:relative}
+    .hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,9vw,6.5rem);line-height:.92;color:var(--white);position:relative}
+    .hero h1 em{color:var(--sky);font-style:normal}
+    .hero-sub{color:rgba(255,255,255,.65);font-size:clamp(1rem,2.5vw,1.15rem);line-height:1.65;max-width:620px;margin:1.5rem auto 2.5rem;position:relative}
+    .hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;position:relative}
+    .btn-primary{background:var(--lime);color:var(--navy);font-weight:900;font-size:1rem;padding:.9rem 2.25rem;border-radius:50px;text-decoration:none;text-transform:uppercase;letter-spacing:.5px;transition:transform .2s,box-shadow .2s}
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(163,230,53,.4)}
+    .btn-ghost{background:transparent;color:rgba(255,255,255,.75);font-weight:700;font-size:.95rem;padding:.9rem 2rem;border-radius:50px;text-decoration:none;border:2px solid rgba(255,255,255,.25);transition:border-color .2s,color .2s}
+    .btn-ghost:hover{border-color:var(--white);color:var(--white)}
+    .hero-emojis{display:flex;justify-content:center;gap:1.5rem;font-size:2.8rem;margin-top:3.5rem;position:relative;flex-wrap:wrap}
+    .he{animation:float 3s ease-in-out infinite}
+    .he:nth-child(2){animation-delay:.3s}.he:nth-child(3){animation-delay:.6s}.he:nth-child(4){animation-delay:.9s}.he:nth-child(5){animation-delay:1.2s}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    .stats-bar{background:var(--cobalt);padding:1.5rem 2rem}
+    .stats-inner{max-width:1100px;margin:0 auto;display:flex;gap:2rem;flex-wrap:wrap;justify-content:center;align-items:center}
+    .stat{text-align:center}
+    .stat-num{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;color:var(--lime);line-height:1}
+    .stat-label{font-size:.72rem;font-weight:700;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:1px}
+    main{max-width:1200px;margin:0 auto;padding:4rem 2rem}
+    .section-header{margin-bottom:2.5rem}
+    .section-header h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,5vw,3.2rem);color:var(--navy)}
+    .section-header h2 span{color:var(--cobalt)}
+    .section-header p{color:var(--muted);font-size:1rem;margin-top:.5rem;max-width:600px}
+    .trending-strip{background:linear-gradient(135deg,#1a1a2e,#16213e);border-radius:20px;padding:2rem 2.5rem;margin-bottom:4rem;border:1px solid rgba(251,146,60,.3)}
+    .trending-strip h3{font-family:'Bebas Neue',sans-serif;font-size:1.6rem;color:var(--white);margin-bottom:1.25rem;display:flex;align-items:center;gap:.75rem}
+    .trending-cards{display:flex;gap:1rem;flex-wrap:wrap}
+    .trending-pill{display:flex;align-items:center;gap:.6rem;background:rgba(251,146,60,.1);border:1.5px solid rgba(251,146,60,.4);color:rgba(255,255,255,.9);font-weight:800;font-size:.9rem;padding:.6rem 1.2rem;border-radius:50px;text-decoration:none;transition:background .2s,border-color .2s}
+    .trending-pill:hover{background:rgba(251,146,60,.2);border-color:var(--orange)}
+    .sports-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem;margin-bottom:5rem}
+    .sport-card{background:var(--white);border:2px solid var(--border);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--navy);display:flex;flex-direction:column;transition:box-shadow .2s,border-color .2s,transform .2s}
+    .sport-card:hover{box-shadow:0 12px 40px rgba(0,0,0,.1);border-color:#a5b4fc;transform:translateY(-3px)}
+    .card-top{padding:1.75rem 1.5rem 1.25rem;min-height:120px;display:flex;flex-direction:column;justify-content:space-between}
+    .card-emoji{font-size:3rem;line-height:1;margin-bottom:.75rem;display:block}
+    .card-badges{display:flex;gap:.5rem;flex-wrap:wrap}
+    .badge{font-size:.65rem;font-weight:900;text-transform:uppercase;letter-spacing:.5px;padding:.25rem .65rem;border-radius:50px}
+    .badge-trending{background:linear-gradient(135deg,#f59e0b,#ef4444);color:white}
+    .badge-kit{background:var(--lime);color:var(--navy)}
+    .badge-popular{background:rgba(56,189,248,.2);border:1px solid rgba(56,189,248,.4);color:var(--sky)}
+    .card-body{padding:1.25rem 1.5rem;flex:1;display:flex;flex-direction:column}
+    .card-name{font-family:'Bebas Neue',sans-serif;font-size:1.6rem;color:var(--navy);line-height:1;margin-bottom:.4rem}
+    .card-desc{color:var(--muted);font-size:.875rem;line-height:1.55;flex:1;margin-bottom:1rem}
+    .card-meta{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1rem}
+    .meta-tag{font-size:.72rem;font-weight:700;background:var(--offwhite);border:1px solid var(--border);color:var(--muted);padding:.2rem .65rem;border-radius:50px}
+    .card-footer{display:flex;align-items:center;justify-content:space-between;padding-top:.75rem;border-top:1px solid var(--border)}
+    .card-budget{font-size:.82rem;font-weight:800;color:var(--navy)}
+    .card-budget span{color:var(--muted);font-weight:600}
+    .card-arrow{width:32px;height:32px;background:var(--cobalt);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.9rem;color:white;flex-shrink:0;transition:background .2s,transform .2s}
+    .sport-card:hover .card-arrow{background:var(--lime);color:var(--navy);transform:rotate(-45deg)}
+    .data-section{background:var(--navy);border-radius:24px;padding:3rem 2.5rem;margin-bottom:5rem}
+    .data-section h2{font-family:'Bebas Neue',sans-serif;font-size:2.4rem;color:var(--white);margin-bottom:.5rem}
+    .data-section h2 span{color:var(--lime)}
+    .data-section>p{color:rgba(255,255,255,.55);font-size:.85rem;margin-bottom:2rem}
+    .data-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.25rem}
+    .data-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:1.4rem}
+    .data-num{font-family:'Bebas Neue',sans-serif;font-size:2.8rem;color:var(--lime);line-height:1;margin-bottom:.25rem}
+    .data-label{font-size:.85rem;font-weight:700;color:rgba(255,255,255,.8);margin-bottom:.4rem}
+    .data-source{font-size:.72rem;color:rgba(255,255,255,.35)}
+    .how-section{margin-bottom:5rem}
+    .how-section h2{font-family:'Bebas Neue',sans-serif;font-size:2.4rem;color:var(--navy);margin-bottom:.5rem}
+    .how-section h2 span{color:var(--cobalt)}
+    .how-section>p{color:var(--muted);margin-bottom:2rem}
+    .how-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.25rem}
+    .how-card{background:var(--white);border:2px solid var(--border);border-radius:16px;padding:1.75rem;text-align:center}
+    .how-num{width:44px;height:44px;background:var(--cobalt);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.4rem;color:var(--white);margin:0 auto 1rem}
+    .how-icon{font-size:2rem;margin-bottom:.75rem}
+    .how-card h3{font-size:1rem;font-weight:900;margin-bottom:.5rem}
+    .how-card p{font-size:.875rem;color:var(--muted);line-height:1.55}
+    .cta-banner{background:linear-gradient(135deg,var(--cobalt),#1e3a8a);border-radius:24px;padding:3.5rem 2.5rem;text-align:center;margin-bottom:3rem}
+    .cta-banner h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,5vw,3rem);color:var(--white);margin-bottom:.5rem}
+    .cta-banner h2 span{color:var(--lime)}
+    .cta-banner p{color:rgba(255,255,255,.7);margin-bottom:2rem;font-size:1rem;max-width:520px;margin-left:auto;margin-right:auto}
+    footer{background:#060d16;color:rgba(255,255,255,.4);padding:3rem 2rem;text-align:center}
+    .footer-logo{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:var(--white);margin-bottom:.5rem}
+    .footer-logo span{color:var(--lime)}
+    footer p{font-size:.85rem;line-height:1.65}
+    footer a{color:rgba(255,255,255,.5);text-decoration:none}
+    footer a:hover{color:var(--white)}
+    @media(max-width:768px){nav{padding:0 1rem}.nav-links{gap:.75rem}.hero{padding:6rem 1rem 3rem}.hero-emojis{font-size:2rem;gap:1rem}.stats-inner{gap:1.25rem}.stat-num{font-size:1.8rem}main{padding:2.5rem 1rem}.sports-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem}.data-section,.cta-banner{padding:2rem 1.25rem}.trending-strip{padding:1.5rem}}
+    @media(max-width:480px){.nav-links .nav-link:not(.nav-cta){display:none}.hero h1{font-size:2.8rem}.sports-grid{grid-template-columns:1fr}.hero-btns{flex-direction:column;align-items:center}.how-grid{grid-template-columns:1fr 1fr}.data-grid{grid-template-columns:1fr 1fr}}
+  
+  .affiliate-disclosure{background:#fefce8;border:1px solid #fde68a;border-left:4px solid #f59e0b;padding:.85rem 1.25rem;font-size:.85rem;color:#78350f;line-height:1.6;text-align:center}
+  .affiliate-disclosure strong{color:#92400e}
+  </style>
+
+  <!-- Structured Data / JSON-LD -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"My First Sport Kit","url":"https://www.myfirstsportkit.com","description":"Complete gear guides for 20 youth sports — everything your child needs to start playing, explained for parents.","publisher":{"@type":"Organization","name":"My First Sport Kit","url":"https://www.myfirstsportkit.com"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.myfirstsportkit.com"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Youth Sports Gear Guides","description":"Complete beginner gear guides for 20 youth sports","numberOfItems":20,"itemListElement":[{"@type":"ListItem","position":1,"name":"Soccer Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/soccer"},{"@type":"ListItem","position":2,"name":"Basketball Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/basketball"},{"@type":"ListItem","position":3,"name":"Volleyball Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/volleyball"},{"@type":"ListItem","position":4,"name":"Beach Volleyball Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/beach-volleyball"},{"@type":"ListItem","position":5,"name":"Baseball Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/baseball"},{"@type":"ListItem","position":6,"name":"Softball Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/softball"},{"@type":"ListItem","position":7,"name":"Flag Football Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/flag-football"},{"@type":"ListItem","position":8,"name":"Swimming Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/swimming"},{"@type":"ListItem","position":9,"name":"Tennis Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/tennis"},{"@type":"ListItem","position":10,"name":"Gymnastics Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/gymnastics"},{"@type":"ListItem","position":11,"name":"Track & Field Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/track-and-field"},{"@type":"ListItem","position":12,"name":"Lacrosse Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/lacrosse"},{"@type":"ListItem","position":13,"name":"Martial Arts Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/martial-arts"},{"@type":"ListItem","position":14,"name":"Pickleball Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/pickleball"},{"@type":"ListItem","position":15,"name":"Ice Hockey Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/ice-hockey"},{"@type":"ListItem","position":16,"name":"Cheerleading Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/cheerleading"},{"@type":"ListItem","position":17,"name":"Wrestling Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/wrestling"},{"@type":"ListItem","position":18,"name":"Field Hockey Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/field-hockey"},{"@type":"ListItem","position":19,"name":"Golf Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/golf"},{"@type":"ListItem","position":20,"name":"Dance Gear Guide for Beginners","url":"https://www.myfirstsportkit.com/dance"}]}</script>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="nav-logo">My First <span>Sport</span> Kit</a>
+    <div class="nav-links">
+      <a href="#sports" class="nav-link">All Sports</a>
+      <a href="#data" class="nav-link">The Data</a>
+      <a href="#" class="nav-link nav-cta">Join Waitlist</a>
+    </div>
+  </nav>
+  <section class="hero">
+    <div class="hero-badge">&#x2705; 20 Sports &middot; Free Guides &middot; No Fluff</div>
+    <h1>Your Kid Wants<br>to Play a Sport.<br><em>Now What?</em></h1>
+    <p class="hero-sub">Every sport has a gear list. Most are confusing, overpriced, or written for coaches. We wrote ours for parents. Find exactly what your child needs&mdash;and why&mdash;for 20 of the most popular youth sports in America.</p>
+    <div class="hero-btns">
+      <a href="#sports" class="btn-primary">&#x1F3C5; Find Your Sport</a>
+      <a href="#data" class="btn-ghost">See the Trends &rarr;</a>
+    </div>
+    <div class="hero-emojis">
+      <span class="he">&#x26BD;</span><span class="he">&#x1F3C0;</span><span class="he">&#x1F3C8;</span><span class="he">&#x1F3D0;</span><span class="he">&#x1F3BE;</span>
+    </div>
+  </section>
+  <div class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat"><div class="stat-num">65%</div><div class="stat-label">Youth Participation 2024 &mdash; Record High</div></div>
+      <div class="stat"><div class="stat-num">20</div><div class="stat-label">Sports with Complete Gear Guides</div></div>
+      <div class="stat"><div class="stat-num">$1,016</div><div class="stat-label">Avg. Annual Family Sports Spend 2024</div></div>
+      <div class="stat"><div class="stat-num">388%</div><div class="stat-label">Girls' Flag Football Growth Since 2019</div></div>
+    </div>
+  </div>
+  
+  <div class="affiliate-disclosure">
+    <strong>Transparency Note:</strong> We independently research and recommend the best gear for kids. When you buy through our links, we may earn a commission at no extra cost to you. This keeps our expert guides free for all parents.
+  </div>
+
+  <main>
+    <div class="trending-strip">
+      <h3>&#x1F525; Trending Now in 2025&ndash;2026</h3>
+      <div class="trending-cards">
+        <a href="flag-football.html" class="trending-pill"><span>&#x1F3C8;</span> Flag Football</a>
+        <a href="volleyball.html" class="trending-pill"><span>&#x1F3D0;</span> Volleyball</a>
+        <a href="pickleball.html" class="trending-pill"><span>&#x1F3D3;</span> Pickleball</a>
+        <a href="lacrosse.html" class="trending-pill"><span>&#x1F94D;</span> Lacrosse</a>
+        <a href="tennis.html" class="trending-pill"><span>&#x1F3BE;</span> Tennis</a>
+        <a href="martial-arts.html" class="trending-pill"><span>&#x1F94B;</span> Martial Arts</a>
+        <a href="beach-volleyball.html" class="trending-pill"><span>&#x1F3D6;&#xFE0F;</span> Beach Volleyball</a>
+        <a href="golf.html" class="trending-pill"><span>&#x26F3;</span> Golf</a>
+      </div>
+    </div>
+    <div id="sports" class="section-header">
+      <h2>All <span>20 Sports</span> &mdash; Complete Gear Guides</h2>
+      <p>Each guide covers every item in priority order&mdash;must-haves first&mdash;with honest, parent-friendly explanations of why each item matters.</p>
+    </div>
+    <div class="sports-grid">
+      <a href="soccer.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#064e3b,#065f46)"><span class="card-emoji">&#x26BD;</span><div class="card-badges"><span class="badge badge-popular">&#x2B50; Most Played</span></div></div><div class="card-body"><div class="card-name">Soccer</div><div class="card-desc">America's most-played youth sport &mdash; 1 in 4 kids plays soccer. Affordable, accessible, and perfect for beginners of all ages.</div><div class="card-meta"><span class="meta-tag">Ages 4&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">8 items</span></div><div class="card-footer"><span class="card-budget">~$80 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="basketball.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#7c2d12,#9a3412)"><span class="card-emoji">&#x1F3C0;</span><div class="card-badges"><span class="badge badge-popular">&#x1F3C6; #1 by Participation</span></div></div><div class="card-body"><div class="card-name">Basketball</div><div class="card-desc">The most popular youth sport in America &mdash; nearly 42% of youth athletes play basketball. Indoor, year-round, minimal gear.</div><div class="card-meta"><span class="meta-tag">Ages 5&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">7 items</span></div><div class="card-footer"><span class="card-budget">~$70 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="volleyball.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#1e3a8a,#1d4ed8)"><span class="card-emoji">&#x1F3D0;</span><div class="card-badges"><span class="badge badge-trending">&#x1F525; +33% in 2024</span><span class="badge badge-kit">🛒 Kit Coming Soon</span></div></div><div class="card-body"><div class="card-name">Volleyball</div><div class="card-desc">The fastest-growing team sport &mdash; registrations up 33% in 2024. Boys' HS volleyball grew 13%. Indoor and outdoor versions both thriving.</div><div class="card-meta"><span class="meta-tag">Ages 7&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">9 items</span></div><div class="card-footer"><span class="card-budget">~$120 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="flag-football.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#78350f,#92400e)"><span class="card-emoji">&#x1F3C8;</span><div class="card-badges"><span class="badge badge-trending">&#x1F525; 2028 Olympics</span></div></div><div class="card-body"><div class="card-name">Flag Football</div><div class="card-desc">The only team sport with consistent growth since 2019. Girls' flag up 388%. Non-contact, safe, and confirmed for the 2028 LA Olympics.</div><div class="card-meta"><span class="meta-tag">Ages 5&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">6 items</span></div><div class="card-footer"><span class="card-budget">~$60 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="baseball.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#1c1917,#292524)"><span class="card-emoji">&#x26BE;</span><div class="card-badges"><span class="badge badge-popular">&#x2B50; America's Pastime</span></div></div><div class="card-body"><div class="card-name">Baseball</div><div class="card-desc">1 in 4 kids plays baseball. Has the most gear requirements of any team sport &mdash; this guide walks through every item in priority order.</div><div class="card-meta"><span class="meta-tag">Ages 4&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">8 items</span></div><div class="card-footer"><span class="card-budget">~$150 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="softball.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#4c1d95,#5b21b6)"><span class="card-emoji">&#x1F94E;</span><div class="card-badges"><span class="badge badge-popular">&#x2B50; Top Girls' Sport</span></div></div><div class="card-body"><div class="card-name">Softball</div><div class="card-desc">Fastpitch softball is a top pathway sport for girls. Different gloves, bats, and helmets from baseball &mdash; this guide explains every difference.</div><div class="card-meta"><span class="meta-tag">Ages 5&ndash;18</span><span class="meta-tag">Girls &amp; Boys</span><span class="meta-tag">8 items</span></div><div class="card-footer"><span class="card-budget">~$130 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="swimming.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#0c4a6e,#075985)"><span class="card-emoji">&#x1F3CA;</span><div class="card-badges"><span class="badge badge-popular">&#x2B50; Lifetime Sport</span></div></div><div class="card-body"><div class="card-name">Swimming</div><div class="card-desc">A lifetime sport with full-body benefits. Competitive swimming has a compact, affordable gear list that's often misunderstood &mdash; this guide clears it up.</div><div class="card-meta"><span class="meta-tag">Ages 5&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">8 items</span></div><div class="card-footer"><span class="card-budget">~$85 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="gymnastics.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#701a75,#86198f)"><span class="card-emoji">&#x1F938;</span><div class="card-badges"><span class="badge badge-popular">&#x2B50; 7.4% Participation</span></div></div><div class="card-body"><div class="card-name">Gymnastics</div><div class="card-desc">Builds strength, flexibility, and body awareness that benefits every other sport. Minimal personal gear &mdash; the gym provides the equipment.</div><div class="card-meta"><span class="meta-tag">Ages 3&ndash;18</span><span class="meta-tag">Girls &amp; Boys</span><span class="meta-tag">6 items</span></div><div class="card-footer"><span class="card-budget">~$75 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="tennis.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#14532d,#166534)"><span class="card-emoji">&#x1F3BE;</span><div class="card-badges"><span class="badge badge-trending">&#x1F525; Growing Fast</span></div></div><div class="card-body"><div class="card-name">Tennis</div><div class="card-desc">A lifetime sport that grew steadily through 2019&ndash;2024. The most important purchase is a racket the right size &mdash; this guide makes it simple.</div><div class="card-meta"><span class="meta-tag">Ages 4&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">7 items</span></div><div class="card-footer"><span class="card-budget">~$100 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="track-and-field.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#1e1b4b,#312e81)"><span class="card-emoji">&#x1F3C3;</span><div class="card-badges"><span class="badge badge-popular">&#x2B50; Universal Sport</span></div></div><div class="card-body"><div class="card-name">Track &amp; Field</div><div class="card-desc">The most inclusive sport &mdash; every body type excels at different events. Sprints, distance, jumps, throws. Simple gear list, serious development.</div><div class="card-meta"><span class="meta-tag">Ages 6&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">7 items</span></div><div class="card-footer"><span class="card-budget">~$75 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="lacrosse.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#7f1d1d,#991b1b)"><span class="card-emoji">&#x1F94D;</span><div class="card-badges"><span class="badge badge-trending">&#x1F525; Fastest Growing</span></div></div><div class="card-body"><div class="card-name">Lacrosse</div><div class="card-desc">The fastest-growing club sport in America. Boys' and girls' versions have very different gear requirements &mdash; this guide explains both clearly.</div><div class="card-meta"><span class="meta-tag">Ages 6&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">8 items</span></div><div class="card-footer"><span class="card-budget">~$175 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="martial-arts.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#18181b,#27272a)"><span class="card-emoji">&#x1F94B;</span><div class="card-badges"><span class="badge badge-trending">&#x1F525; Trending</span></div></div><div class="card-body"><div class="card-name">Martial Arts</div><div class="card-desc">Karate, taekwondo, jiu-jitsu &mdash; all growing fast. Builds discipline, confidence, and self-defense. Minimal gear to start; sparring kit added later.</div><div class="card-meta"><span class="meta-tag">Ages 3&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">6 items</span></div><div class="card-footer"><span class="card-budget">~$90 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="pickleball.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#065f46,#047857)"><span class="card-emoji">&#x1F3D3;</span><div class="card-badges"><span class="badge badge-trending">&#x1F525; #1 Trending Sport</span></div></div><div class="card-body"><div class="card-name">Pickleball</div><div class="card-desc">America's fastest-growing sport for all ages. Easy to learn, cheap to start, playable at thousands of new courts nationwide.</div><div class="card-meta"><span class="meta-tag">Ages 5&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">6 items</span></div><div class="card-footer"><span class="card-budget">~$65 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="ice-hockey.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#0f172a,#1e293b)"><span class="card-emoji">&#x1F3D2;</span><div class="card-badges"><span class="badge badge-popular">&#x2B50; Most Gear Required</span></div></div><div class="card-body"><div class="card-name">Ice Hockey</div><div class="card-desc">Exhilarating and fast. Also one of the most gear-intensive youth sports. This guide gives an honest breakdown of costs and where to save vs. spend.</div><div class="card-meta"><span class="meta-tag">Ages 4&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">9 items</span></div><div class="card-footer"><span class="card-budget">~$400 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="cheerleading.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#831843,#9d174d)"><span class="card-emoji">&#x1F4E3;</span><div class="card-badges"><span class="badge badge-popular">&#x2B50; 6.8% Participation</span></div></div><div class="card-body"><div class="card-name">Cheerleading</div><div class="card-desc">A top participation sport combining gymnastics, dance, and teamwork. Sideline and competitive cheer have different gear needs &mdash; both covered here.</div><div class="card-meta"><span class="meta-tag">Ages 4&ndash;18</span><span class="meta-tag">Girls &amp; Boys</span><span class="meta-tag">7 items</span></div><div class="card-footer"><span class="card-budget">~$100 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="wrestling.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#1c1917,#44403c)"><span class="card-emoji">&#x1F93C;</span><div class="card-badges"><span class="badge badge-popular">&#x2B50; Girls Growing Fast</span></div></div><div class="card-body"><div class="card-name">Wrestling</div><div class="card-desc">One of the world's oldest sports and one of the best for building total-body strength. Girls' wrestling is the fastest-growing HS sport in the US.</div><div class="card-meta"><span class="meta-tag">Ages 5&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">6 items</span></div><div class="card-footer"><span class="card-budget">~$85 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="field-hockey.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#14532d,#166534)"><span class="card-emoji">&#x1F3D1;</span><div class="card-badges"><span class="badge badge-popular">&#x2B50; Top Girls' Sport</span></div></div><div class="card-body"><div class="card-name">Field Hockey</div><div class="card-desc">A top girls' sport at the HS and collegiate level. Requires specific stick sizing, goggles, and shin guards &mdash; all explained clearly for parents.</div><div class="card-meta"><span class="meta-tag">Ages 7&ndash;18</span><span class="meta-tag">Girls &amp; Boys</span><span class="meta-tag">7 items</span></div><div class="card-footer"><span class="card-budget">~$120 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="beach-volleyball.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#78350f,#b45309)"><span class="card-emoji">&#x1F3D6;&#xFE0F;</span><div class="card-badges"><span class="badge badge-trending">&#x1F525; Olympic Sport</span><span class="badge badge-kit">🛒 Kit Coming Soon</span></div></div><div class="card-body"><div class="card-name">Beach Volleyball</div><div class="card-desc">Summer's ultimate sport &mdash; and an Olympic staple. Played barefoot on sand. The gear focus is sun protection, the right outdoor ball, and swimwear.</div><div class="card-meta"><span class="meta-tag">Ages 8&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">7 items</span></div><div class="card-footer"><span class="card-budget">~$90 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+      <a href="golf.html" class="sport-card"><div class="card-top" style="background:linear-gradient(135deg,#14532d,#15803d)"><span class="card-emoji">&#x26F3;</span><div class="card-badges"><span class="badge badge-trending">&#x1F525; Junior Programs Growing</span></div></div><div class="card-body"><div class="card-name">Golf</div><div class="card-desc">A true lifetime sport with growing junior programs nationwide (First Tee, PGA Jr.). Start with 5 properly sized clubs &mdash; this guide explains exactly how.</div><div class="card-meta"><span class="meta-tag">Ages 5&ndash;18</span><span class="meta-tag">Boys &amp; Girls</span><span class="meta-tag">8 items</span></div><div class="card-footer"><span class="card-budget">~$150 <span>to start</span></span><div class="card-arrow">&rarr;</div></div></div></a>
+    </div>
+
+    <div id="data" class="data-section">
+      <h2>Youth Sports <span>by the Numbers</span></h2>
+      <p>2024&ndash;2025 data from Aspen Institute Project Play, SFIA, NFHS, i9 Sports, and Morning Consult.</p>
+      <div class="data-grid">
+        <div class="data-card"><div class="data-num">41.9%</div><div class="data-label">of youth athletes play basketball</div><div class="data-source">Aspen Institute / National Youth Sports Parent Survey 2024</div></div>
+        <div class="data-card"><div class="data-num">388%</div><div class="data-label">cumulative growth in girls' flag football since 2019</div><div class="data-source">NFHS 2024&ndash;25 Participation Survey</div></div>
+        <div class="data-card"><div class="data-num">+33%</div><div class="data-label">volleyball registrations in 2024 vs. 2023</div><div class="data-source">i9 Sports Annual Report 2024</div></div>
+        <div class="data-card"><div class="data-num">+13%</div><div class="data-label">growth in boys' high school volleyball 2024&ndash;25</div><div class="data-source">NFHS State of Play 2025</div></div>
+        <div class="data-card"><div class="data-num">65%</div><div class="data-label">youth participation rate in 2024 &mdash; a national record</div><div class="data-source">SFIA Tracking Data via Project Play 2025</div></div>
+        <div class="data-card"><div class="data-num">$1,016</div><div class="data-label">average annual family spend on primary sport (2024)</div><div class="data-source">Aspen Institute Parent Survey 2024</div></div>
+        <div class="data-card"><div class="data-num">2028</div><div class="data-label">Olympics &mdash; flag football confirmed for LA Games</div><div class="data-source">International Olympic Committee</div></div>
+        <div class="data-card"><div class="data-num">8.3M</div><div class="data-label">high school athletes in 2024&ndash;25 &mdash; all-time record</div><div class="data-source">NFHS 2024&ndash;25 Participation Survey</div></div>
+      </div>
+    </div>
+
+    <div class="how-section">
+      <h2>How <span>This Works</span></h2>
+      <p>Every guide is built for parents, not coaches. Here's the approach.</p>
+      <div class="how-grid">
+        <div class="how-card"><div class="how-num">1</div><div class="how-icon">&#x1F50D;</div><h3>Find Your Sport</h3><p>Choose from 20 complete gear guides &mdash; each written specifically for parents who are new to that sport.</p></div>
+        <div class="how-card"><div class="how-num">2</div><div class="how-icon">&#x2705;</div><h3>See What's Needed</h3><p>Every item is rated Must-Have, Recommended, or Nice-to-Have. Buy essentials first, upgrade later.</p></div>
+        <div class="how-card"><div class="how-num">3</div><div class="how-icon">&#x1F9E0;</div><h3>Understand Why</h3><p>Each item has a plain-English "Why It Matters" explanation so you know exactly what you're buying and why.</p></div>
+        <div class="how-card"><div class="how-num">4</div><div class="how-icon">&#x1F6D2;</div><h3>Buy with Confidence</h3><p>Size guides, budget ranges, and expert tips for every item on the list. Complete ready-to-buy kits launching soon.</p></div>
+      </div>
+    </div>
+
+    <div class="cta-banner">
+      <h2>Complete Kits &mdash; <span>Coming Soon</span></h2>
+      <p>We're building complete starter kits for every sport — everything your child needs in a single order. Be the first to know when we launch.</p>
+      <a href="#" class="btn-primary">&#x1F3C5; Notify Me When Kits Launch</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-logo">My First <span>Sport</span> Kit</div>
+    <p>The complete gear guide for kids starting a new sport &mdash; written for parents, not coaches.</p>
+    <p style="margin-top:.75rem;font-size:.78rem">
+      <a href="soccer.html">Soccer</a> &middot; <a href="basketball.html">Basketball</a> &middot; <a href="volleyball.html">Volleyball</a> &middot; <a href="flag-football.html">Flag Football</a> &middot; <a href="baseball.html">Baseball</a> &middot; <a href="softball.html">Softball</a> &middot; <a href="swimming.html">Swimming</a> &middot; <a href="gymnastics.html">Gymnastics</a> &middot; <a href="tennis.html">Tennis</a> &middot; <a href="track-and-field.html">Track &amp; Field</a> &middot; <a href="lacrosse.html">Lacrosse</a> &middot; <a href="martial-arts.html">Martial Arts</a> &middot; <a href="pickleball.html">Pickleball</a> &middot; <a href="ice-hockey.html">Ice Hockey</a> &middot; <a href="cheerleading.html">Cheerleading</a> &middot; <a href="wrestling.html">Wrestling</a> &middot; <a href="field-hockey.html">Field Hockey</a> &middot; <a href="beach-volleyball.html">Beach Volleyball</a> &middot; <a href="golf.html">Golf</a>
+    </p>
+    <p style="margin-top:1rem">&copy; 2025 My First Sport Kit. All rights reserved.</p>
+  </footer>
+</body>
+</html>
